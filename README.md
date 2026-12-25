@@ -5,7 +5,7 @@
 
 Trending movies, instant search, genre filters, detail views with cast and trailers, and a personal watchlist — all on the TMDB API, all in three static files. The defining design decision: **there is no API token in this project, on purpose.** Every visitor brings their own free TMDB token, which never leaves their browser.
 
-**Live demo:** _TBD — deploy pending owner decision (GitHub Pages or Vercel static)._
+**Live demo:** [abduiwahid.github.io/cinelog-tmdb](https://abduiwahid.github.io/cinelog-tmdb/)
 Run it locally: open `index.html` in a browser, or `python3 -m http.server` in this folder and visit `http://localhost:8000`.
 
 ## Setup — your free TMDB token (one minute)
